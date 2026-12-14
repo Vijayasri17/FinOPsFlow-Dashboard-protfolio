@@ -1,5 +1,3 @@
-
-
 \# Billing Data Validation Report
 
 
@@ -58,7 +56,7 @@
 
 
 
-Total Missing Values: 908,640
+\- Total Missing Values: 908,640
 
 
 
@@ -100,7 +98,7 @@ No duplicate rows were detected.
 
 
 
-Overall Status: FAIL
+\*\*Overall Status: FAIL\*\*
 
 
 
@@ -125,6 +123,4 @@ The Python validation script successfully checked dataset availability, structur
 
 
 Further investigation of missing values is recommended before considering the dataset fully validated.
-
-
 
